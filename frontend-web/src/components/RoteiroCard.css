@@ -1,0 +1,94 @@
+.roteiro-card {
+  background: #fff;
+  color: #222;
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 6px solid #b30000; /* Vermelho Garantido */
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  margin-bottom: 18px;
+  transition: all 0.25s ease;
+}
+
+.roteiro-card:hover {
+  transform: translateX(6px);
+  box-shadow: 0px 6px 16px rgba(0,0,0,0.3);
+}
+
+.roteiro-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.roteiro-card-header h3 {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #900000;
+}
+
+.roteiro-data {
+  font-size: 0.9rem;
+  background: #f8e5a0;
+  padding: 4px 10px;
+  border-radius: 6px;
+  color: #7a4d00;
+  font-weight: bold;
+}
+
+.roteiro-card-content p {
+  margin: 6px 0;
+  font-size: 1rem;
+}
+
+.positivo {
+  color: green;
+  font-weight: bold;
+}
+
+.negativo {
+  color: red;
+  font-weight: bold;
+}
+
+.roteiro-card-actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.btn-open {
+  background: #ffd700;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-edit {
+  background: #228b22;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-delete {
+  background: #cc0000;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-open:hover,
+.btn-edit:hover,
+.btn-delete:hover {
+  opacity: 0.8;
+}
